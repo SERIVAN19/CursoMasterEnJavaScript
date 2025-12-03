@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="main.js" defer></script> <!--Usar defer para cargar el Js en el DOM-->
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Eventos en Js</h1>
+    <ul>
+        <li>
+            <p>Evento Click</p>
+            <button id="botoncito">¡Botoncito!</button>
+        </li>
+        <li>
+            <p>Evento Doble Click</p>
+            <button id="botonDoble">¡Dame dos clicks!</button>
+        </li>
+        <li>
+            <p>Mouse Over, MouseOut y MouseMove</p>
+            <button id="cajaTexto">¡Pasa sobre mi!</button>
+        </li>
+        <li>
+            <p>Eventos de teclado: Mouse keydown, keyup, keypress</p>
+            <input type="text" id="campoTexto" />
+        </li>
+        <li>
+            <p>Eventos de formulario: input, focus, blur y change</p>
+            <form id="superFormulario" style="border: 1px solid blue;">
+                <label for="">Nombre</label>
+                <input type="text" placeholder="Nombre" id="nombre" /></br>
+                <label for="">Email</label>
+                <input type="email" placeholder="Correo Electronico" id="correo" /></br>
+                <select name="" id="genero"></br>
+                    <option value="Masculino">Masculino</option>
+                    <option value="Femenino">Femenino</option>
+                </select></br>
+                <input type="submit" value="Enviar" />
+            </form>
+        </li>
+
+        <li>
+            <p>Eventos de portapapeles copy , cut ,paste y contextmenu</p>
+            <input type="text" placeholder="poratapapeles" id="portapapeles">
+        </li>
+        <li>
+            <p>Dejar de escuchar al Evento Click</p>
+            <button id="botoncito2">¡Hazme otro click!</button>
+        </li>
+        <li id="cajaPadre">
+            <p>Propagacion</p>
+            <button id="cajaHijo">¡clickame!</button>
+        </li>
+    </ul>
+
+</body>
+
+</html>

@@ -1,0 +1,26 @@
+.cajita{
+    background: lightblue;
+    max-width: 50%;
+    margin: 0 auto;
+    padding: 35px;
+    text-align: center;
+    border: 1px solid blue;
+    border-radius: 7px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.articuloBase{
+    border: 1px solid #2b2121ff;
+    margin: 5px;
+    padding: 20px;
+}
+.articuloAmarillo{
+    background-color: yellow;
+    border: 1px solid orangered;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.articuloUltimo{
+    background-color: black;
+    color: white;
+    font-weight: 700;
+}
